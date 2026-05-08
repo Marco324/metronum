@@ -1,0 +1,214 @@
+{
+  "niveles": [
+    {
+      "id": 0,
+      "linea": "1",
+      "estacion": "Talleres",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "Una falta en el sistema de monitoreo del tramo Talleres - San Bernabé borró varios registros de temperatura de los frenos del metro. Los técnicos lograron recuperar la función que modela el comportamiento térmico, pero necesitan estimar la temperatura en un punto específico para determinar si el tren operó dentro del rango seguro. Dada la función f(x) = 2x² + 3x + 1, estima f (2.5) usando los siguientes puntos. Calcula también el error respecto al valor real. ",
+      "tabla_img": "assets/tablas/tabla_talleres.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "f(a)",
+          "respuesta": "6"
+        },
+        {
+          "pregunta": "f(b)",
+          "respuesta": "45"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "25.5"
+        },
+        {
+          "pregunta": "ε",
+          "respuesta": "4.5"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "linea": "1",
+      "estacion": "San Bernabé",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "Los ingenieros del sistema Metrorrey necesitan estimar la velocidad del tren en un punto intermedio del tramo. Los registros del sistema de telemetría arrojaron las siguientes lecturas. Determina la velocidad en x = 3.4.",
+      "tabla_img": "assets/tablas/tabla_sanBernabe.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "Δ³f(xi)",
+          "respuesta": "0.1"
+        },
+        {
+          "pregunta": "s",
+          "respuesta": "2.8"
+        },
+        {
+          "pregunta": "s/2",
+          "respuesta": "2.52"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "67.0752 km/h"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "linea": "1",
+      "estacion": "Unidad Modelo",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "Una sobrecarga en el sistema eléctrico del tramo corrompió parte de la base de datos del controlador de voltaje. El equipo de mantenimiento logró recuperar cuatro registros del comportamiento del voltaje en la línea de alimentación, pero el dato crítico en x = 2.3 segundos quedó perdido. Sin ese valor no es posible certificar que el sistema operó dentro de los parámetros de seguridad. Como ingeniero a cargo, debes reconstruir el dato faltante a partir de los registros recuperados.",
+      "tabla_img": "assets/tablas/tabla_unidadModelo.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "∇²f(xi)",
+          "respuesta": "0.4"
+        },
+        {
+          "pregunta": "s",
+          "respuesta": "-0.4"
+        },
+        {
+          "pregunta": "s/2",
+          "respuesta": "-0.12"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "42.776 V"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "linea": "1",
+      "estacion": "Aztlán",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "Durante una revisión de emergencia en el tramo, el sistema de monitoreo detectó una irregularidad en la frecuencia eléctrica de la catenaria. Los técnicos recuperaron tres registros de frecuencia pero estos fueron capturados en intervalos de tiempo irregulares. Se necesita estimar la frecuencia en t = 2.8 para determinar si hubo riesgo de falla.",
+      "tabla_img": "assets/tablas/tabla_aztlan.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "h2",
+          "respuesta": "1.3"
+        },
+        {
+          "pregunta": "D¹f(x1)",
+          "respuesta": "9.2375"
+        },
+        {
+          "pregunta": "D²f(x1) ",
+          "respuesta": "-0.102106227"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "60.26238095"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "linea": "1",
+      "estacion": "Penitenciaría",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "El sistema de supervisión registró el nivel de tensión en la línea de distribución eléctrica del tramo en tres puntos de medición. Uno de los sensores intermedios presentó una falla y no logró registrar el valor en t = 3.2 segundos. Con los datos disponibles, reconstruye el valor faltante para validar que el suministro eléctrico fue continuo y estable durante el recorrido.",
+      "tabla_img": "assets/tablas/tabla_penitenciaria.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "Término 1",
+          "respuesta": "1.3704"
+        },
+        {
+          "pregunta": "Término 2",
+          "respuesta": "14.2752"
+        },
+        {
+          "pregunta": "Término 3",
+          "respuesta": "-1.4584"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "14.1872"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "linea": "1",
+      "estacion": "Alfonso Reyes",
+      "tipo": "electrico",
+      "puntos": 1000,
+      "descripcion": "El sistema central de Metrorrey detectó una anomalía crítica en la distribución de carga eléctrica del tramo. Los registros fueron capturados por cinco sensores independientes en momentos distintos, por lo que los intervalos de tiempo son irregulares. La falla podría haber causado un cortocircuito en la subestación si el voltaje en t = 3.5 superó el umbral de seguridad. Como ingeniero a cargo, debes reconstruir ese valor antes de que el sistema de emergencia apague toda la línea.",
+      "tabla_img": "assets/tablas/tabla_alfonsoReyes.png",
+      "seleccion_metodo": [
+        {
+            "correcto": "Interpolación Lineal",
+            "incorrecto1": "Diferencias Divididas",
+            "incorrecto2": "Lagrange",
+            "incorrecto3": "Newton Hacia Atrás"
+        }
+      ],
+      "preguntas": [
+        {
+          "pregunta": "D²f(x1) ",
+          "respuesta": "0.7776"
+        },
+        {
+          "pregunta": "D³f(x1)",
+          "respuesta": "-0.0913"
+        },
+        {
+          "pregunta": "D⁴f(x1)",
+          "respuesta": "0.0484"
+        },
+        {
+          "pregunta": "g(x)",
+          "respuesta": "32.0431"
+        }
+      ]
+    }
+  ]
+}
